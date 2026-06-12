@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is gitignored.
+alert_email = "you@example.com"
+
+# region           = "us-east-1"
+# project          = "aws-lab"
+# budget_limit_usd = 5
+# enable_lambda    = true   # Week 2: after running lambda/build.sh
